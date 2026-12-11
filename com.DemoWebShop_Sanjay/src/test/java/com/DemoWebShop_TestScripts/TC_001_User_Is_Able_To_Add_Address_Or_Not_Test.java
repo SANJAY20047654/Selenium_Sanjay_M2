@@ -16,6 +16,7 @@ public class TC_001_User_Is_Able_To_Add_Address_Or_Not_Test extends BaseTest
 	
    public void addAddress() throws EncryptedDocumentException, IOException, InterruptedException
    {
+	   System.out.println();
 	   webDriverUtil.javaScriptClick(driver, homePage.getAddresssButton());
 	   
 	   Addresses_Page addressesPage = new Addresses_Page(driver);
