@@ -56,11 +56,11 @@ public class BaseTest
    public void beforeClass() throws IOException
    {
 	   System.out.println("Before Class");
-	   String browser = fileutil.readdatafrompropertyFile("browserName");
-	   String Url = fileutil.readdatafrompropertyFile("url");  
+//	   String browser = fileutil.readdatafrompropertyFile("browserName");
+//	   String Url = fileutil.readdatafrompropertyFile("url");  
 	   
-//	   String browser=System.getProperty("browserName"); // both line 62 and 63 commands use it on command prompt by opening the file explorer and type CMD inside the com.webshop.sanjay the above commands will not work for CMD exceution
-//	   String Url=System.getProperty("baseUrl");
+	   String browser=System.getProperty("browserName"); // both line 62 and 63 commands use it on command prompt by opening the file explorer and type CMD inside the com.webshop.sanjay the above commands will not work for CMD exceution
+	   String Url=System.getProperty("baseUrl");
 			   
 	   if(browser.equalsIgnoreCase("chrome"))
 	   {
